@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10100f">
+<meta name="description" content="Discover sweepstakes casino referral offers and promotional codes at The Bonus Vault.">
+<title>The Bonus Vault | Referral Offers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">BV</span><span>THE BONUS <b>VAULT</b></span></a><nav><a href="#offers">Offers</a><a href="#about">How it works</a><button class="admin-link" id="adminOpen">Admin</button></nav></header>
+<main>
+<section class="hero"><div class="eyebrow"><span></span> THE REFERRAL COLLECTION</div><h1>Unlock your next<br><em>great offer.</em></h1><p class="hero-copy">Explore sweepstakes casino referral links in one curated place. Review each site's terms and eligibility before signing up.</p><a class="gold-button" href="#offers">Explore offers <span>↓</span></a><div class="hero-foot"><span>CURATED REFERRAL LINKS</span><span>18+ / LEGAL AGE REQUIRED</span></div></section>
+<section class="offers-section" id="offers"><div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Featured <em>offers</em></h2></div><div class="count" id="offerCount">06 OFFERS</div></div><div id="offerGrid" class="offer-grid"><div class="loading">Loading the collection…</div></div></section>
+<section class="info" id="about"><div class="info-icon">✦</div><div><h2>Know before you play.</h2><p>These are promotional referral links. The Bonus Vault is not a casino, does not operate games, and does not guarantee bonuses or winnings. Offers, eligibility, and redemption rules are controlled by each third-party site.</p></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">BV</span><span>THE BONUS <b>VAULT</b></span></a><p>Promotional website · Not affiliated with the listed brands unless expressly stated.</p><p class="legal">18+ or the legal age in your jurisdiction. Sweepstakes promotions may not be available everywhere. Check local laws and each operator's official rules. No purchase necessary where required by applicable sweepstakes rules. Play responsibly.</p><span class="copyright">© <span id="year"></span> THE BONUS VAULT</span></footer>
+<div class="modal-backdrop" id="adminModal" hidden><section class="modal"><button class="close" id="adminClose" aria-label="Close">×</button><div id="loginPanel"><div class="eyebrow">VAULT MANAGEMENT</div><h2>Admin access</h2><p class="muted">Sign in with the administrator account configured in Supabase.</p><label>Email<input id="email" type="email" autocomplete="username"></label><label>Password<input id="password" type="password" autocomplete="current-password"></label><button class="gold-button full" id="loginBtn">Sign in</button><p id="loginMsg" class="message"></p></div><div id="dashboard" hidden><div class="eyebrow">VAULT MANAGEMENT</div><h2>Manage offers</h2><p class="muted">Changes publish to the live directory.</p><div class="form-grid"><label>Casino name<input id="casinoName" placeholder="Casino name"></label><label>Referral URL<input id="casinoUrl" type="url" placeholder="https://…"></label><label>Referral code (optional)<input id="casinoCode" placeholder="Your code"></label><label>Short note<input id="casinoNote" placeholder="Offer details / reminder"></label></div><input id="editId" type="hidden"><div class="actions"><button class="gold-button" id="saveBtn">Add offer</button><button class="ghost-button" id="cancelEdit" hidden>Cancel edit</button><button class="ghost-button" id="logoutBtn">Sign out</button></div><p id="adminMsg" class="message"></p><div id="adminList" class="admin-list"></div></div></section></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
